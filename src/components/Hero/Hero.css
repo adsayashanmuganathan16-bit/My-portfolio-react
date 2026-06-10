@@ -1,0 +1,152 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 8% 50px;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hello {
+  color: #38bdf8;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.name {
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.name span {
+  background: linear-gradient(to right, #38bdf8, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.typing-container {
+  font-size: 2.5rem;
+  color: #cbd5e1;
+  height: 60px;
+  margin-bottom: 35px;
+}
+
+.cursor {
+  color: #38bdf8;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.hero-social {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.hero-social a {
+  color: white;
+  font-size: 1.6rem;
+  transition: 0.3s;
+}
+
+.hero-social a:hover {
+  color: #38bdf8;
+  transform: translateY(-5px);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.talk-btn {
+  background: linear-gradient(45deg, #2563eb, #3b82f6);
+  color: white;
+  padding: 18px 40px;
+  border-radius: 18px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.4);
+  transition: 0.3s;
+}
+
+.talk-btn:hover {
+  transform: translateY(-5px);
+}
+
+.download-btn {
+  border: 2px solid #2563eb;
+  color: #60a5fa;
+  padding: 18px 40px;
+  border-radius: 18px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-wrapper {
+  width: 430px;
+  height: 430px;
+  border-radius: 50%;
+  padding: 6px;
+  background: linear-gradient(45deg, #38bdf8, #8b5cf6);
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.3);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #020617;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-buttons,
+  .hero-social {
+    justify-content: center;
+  }
+
+  .name {
+    font-size: 3rem;
+  }
+
+  .typing-container {
+    font-size: 1.6rem;
+  }
+
+  .profile-wrapper {
+    width: 280px;
+    height: 280px;
+  }
+}

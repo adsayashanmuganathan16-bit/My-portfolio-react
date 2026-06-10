@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top, #081225 0%, #020617 100%);
+  color: white;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #1e293b;
+  border-radius: 30px;
+  padding: 50px;
+  margin-bottom: 50px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #38bdf8;
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  color: #38bdf8;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 30px;
+  }
+}

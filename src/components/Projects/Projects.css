@@ -1,0 +1,16 @@
+.project-box {
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 4px solid #38bdf8;
+  padding: 25px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.project-box h3 {
+  margin-bottom: 10px;
+}
+
+.project-box p {
+  color: #cbd5e1;
+  line-height: 1.8;
+}

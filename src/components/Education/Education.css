@@ -1,0 +1,42 @@
+.education-title {
+  color: #38bdf8;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.education-heading {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  color: white !important;
+}
+
+.education-box {
+  border: 2px solid #38bdf8;
+  border-radius: 25px;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.03);
+  transition: 0.3s;
+}
+
+.education-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+.education-box h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.education-box h4 {
+  color: #22c55e;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.education-box p {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
